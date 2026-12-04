@@ -5,17 +5,18 @@ html, body {
   font-size: 16px;
 }
 
-p, li, label, span, div, details, summary {
-  color: inherit;
-}
-
 h1, h2, h3 {
   color: crimson !important;
   font-family: Impact, sans-serif;
 }
 
-summary {
+details, summary {
   cursor: pointer;
+  color: black !important;
+}
+
+details p, details li, details span, details div {
+  color: black !important;
 }
 
 a {
