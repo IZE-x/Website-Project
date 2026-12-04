@@ -22,3 +22,8 @@ details p, details li, details span, details div {
 a {
   color: crimson;
 }
+details.w3-white,
+details.w3-white summary,
+details.w3-white p {
+  color: black !important;
+}
