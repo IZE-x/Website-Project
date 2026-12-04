@@ -1,5 +1,4 @@
 <!DOCTYPE html>
-<html lang="en">
 <head>
 <title>Valopedia - Search</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -22,7 +21,6 @@
 
   <section class="w3-padding-32">
     <h1>Search Info</h1>
-    <label for="q">Type an agent or topic:</label><br><br>
     <input id="q" type="search" class="w3-input w3-border" placeholder="Search VALORANT info...">
     <p class="w3-margin-top">Or browse the <a href="agents.html">full Agents list</a> to view every character and ability.</p>
   </section>
