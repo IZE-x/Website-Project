@@ -1,0 +1,20 @@
+body {
+  background-color: black;
+  color: black;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+}
+
+h1, h2, h3 {
+  color: crimson;
+  font-family: Impact, sans-serif;
+}
+
+summary {
+  cursor: pointer;
+  color: black;
+}
+
+a {
+  color: crimson;
+}
