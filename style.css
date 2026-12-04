@@ -45,3 +45,7 @@ summary {
 a {
   color: crimson;
 }
+
+p, details, summary, li {
+  color: #ffffff !important;
+}
